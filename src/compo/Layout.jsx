@@ -10,9 +10,11 @@ function Layout() {
             <Link to="/react-site2/">Home</Link>
           </li>
           <li>
-            <Link to="/react-site2/login">Login</Link>
-          </li>
-        
+            <Link to="/react-site2/login/">Login</Link>
+          </li>    
+          <li>
+            <Link to="/react-site2/Mywork/">Mywork</Link>
+          </li>    
         </ul>
       </nav>
       <Outlet></Outlet>
